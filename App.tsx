@@ -269,6 +269,7 @@ export default function App() {
             horizontal 
             showsHorizontalScrollIndicator={false}
             style={styles.countryScrollView}
+            keyboardShouldPersistTaps="always"
           >
             {[
               { code: 'MX', name: '🇲🇽 México' },
@@ -343,7 +344,7 @@ export default function App() {
             </Text>
           </View>
         ) : (
-          <ScrollView style={styles.holidaysList} showsVerticalScrollIndicator={false}>
+          <ScrollView style={styles.holidaysList} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="always">
             {sorted.map((holiday, index) => (
               <View key={index} style={styles.holidayCard}>
                 <View style={styles.holidayCardHeader}>
@@ -439,7 +440,7 @@ export default function App() {
             </Text>
           </View>
         ) : (
-          <ScrollView style={styles.eventsList} showsVerticalScrollIndicator={false}>
+          <ScrollView style={styles.eventsList} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="always">
             {sorted.map(event => (
               <TouchableOpacity
                 key={event.id}
@@ -513,6 +514,7 @@ export default function App() {
         showsHorizontalScrollIndicator={false} 
         style={styles.tabs}
         contentContainerStyle={styles.tabsContent}
+        keyboardShouldPersistTaps="always"
       >
         <TouchableOpacity
           style={[styles.tab, currentScreen === 'calendar' && styles.tabActive]}
@@ -614,7 +616,7 @@ export default function App() {
               </TouchableOpacity>
             </View>
 
-            <ScrollView style={styles.form} showsVerticalScrollIndicator={false}>
+            <ScrollView style={styles.form} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="always">
               <View style={styles.formGroup}>
                 <Text style={styles.label}>📝 Título *</Text>
                 <TextInput
